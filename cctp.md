@@ -39,5 +39,8 @@ Elle perttra notamment:
 - De disposer de listes de sélection pour les champs qui sont adaptés à ce mode de saisie (ex. : mots-clés Inspire)
 - L'autocomplétion et un remplissage automatique de champ en fonction d'une valeur (ex.: emprise géographique en fonction du nom - cf. maquette)
 
+## Maquette:
 
 Une maquette a été réalisée. Elle couvre la majorité des fonctionnalités citées ci-dessus: http://www.cigalsace.net/mdEdit/0.06/
+
+Page du projet: https://github.com/cigalsace/mdedit
